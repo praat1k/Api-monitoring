@@ -1,0 +1,89 @@
+:root {
+  --bg-canvas: #070c18;
+  --bg-surface: #0f172a;
+  --bg-elevated: #162033;
+  --border-subtle: rgba(148, 163, 184, 0.14);
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+}
+
+body.theme-light {
+  --bg-canvas: #f1f5f9;
+  --bg-surface: #ffffff;
+  --bg-elevated: #f8fafc;
+  --border-subtle: rgba(15, 23, 42, 0.1);
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.ha-surface {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+}
+
+.ha-elevated {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+}
+
+.ha-input {
+  background-color: var(--bg-canvas);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.ha-input:focus {
+  border-color: #0ea5e9;
+  box-shadow: 0 0 0 2px rgba(14, 165, 233, 0.2);
+}
+
+.CodeMirror {
+  height: 220px;
+  border-radius: 0.5rem;
+  border: 1px solid var(--border-subtle);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 12.5px;
+}
+
+.nav-item.active {
+  background: linear-gradient(90deg, rgba(14, 165, 233, 0.16), rgba(14, 165, 233, 0.03));
+  color: #38bdf8;
+  border-left: 3px solid #0ea5e9;
+}
+
+.ha-tour-highlight {
+  position: relative;
+  box-shadow: 0 0 0 2px #38bdf8, 0 0 18px rgba(56, 189, 248, 0.45);
+  border-radius: 0.5rem;
+  z-index: 45;
+}
+
+.method-badge {
+  font-family: ui-monospace, monospace;
+  font-weight: 700;
+  font-size: 0.7rem;
+  padding: 0.15rem 0.45rem;
+  border-radius: 0.35rem;
+  letter-spacing: 0.03em;
+}
+.method-GET { background: rgba(16, 185, 129, 0.15); color: #34d399; }
+.method-POST { background: rgba(14, 165, 233, 0.15); color: #38bdf8; }
+.method-PUT { background: rgba(245, 158, 11, 0.15); color: #fbbf24; }
+.method-PATCH { background: rgba(168, 85, 247, 0.15); color: #c084fc; }
+.method-DELETE { background: rgba(244, 63, 94, 0.15); color: #fb7185; }
+.method-HEAD, .method-OPTIONS { background: rgba(148, 163, 184, 0.18); color: #cbd5e1; }
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.25); border-radius: 999px; }

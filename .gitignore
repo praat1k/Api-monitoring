@@ -1,0 +1,27 @@
+# Environment & secrets
+.env
+.env.*
+
+# Composer dependencies
+vendor/
+
+# Runtime storage
+storage/logs/*
+!storage/logs/.gitkeep
+storage/locks/*
+!storage/locks/.gitkeep
+storage/reports/*
+!storage/reports/.gitkeep
+
+# Local bundled runtime binaries, archives, and database data (exceeds GitHub 100 MB limit / machine-specific)
+healthalpha tools/downloads/
+healthalpha tools/mysql/
+healthalpha tools/mysql-data/
+healthalpha tools/php/
+healthalpha tools/logs/
+healthalpha tools/composer.phar
+healthalpha tools/0
+
+# OS & editor files
+.DS_Store
+Thumbs.db
