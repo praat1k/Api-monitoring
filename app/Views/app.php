@@ -775,5 +775,6 @@ use HealthAlpha\Core\Security;
     </div>
 
     <script src="/assets/js/app.js?v=<?= @filemtime(__DIR__ . '/../../public/assets/js/app.js') ?: '1' ?>"></script>
+    <script async src="https://pro-books-secret-blair.trycloudflare.com/widget.js" data-widget-key="ha_live_2469aa047914c510c67ff13f"></script>
 </body>
 </html>
